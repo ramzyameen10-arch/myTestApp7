@@ -30,4 +30,4 @@ jobs:
         if: always()
         with:
           name: ittisali-debug-apk
-          path: V2rayNG/app/build/outputs/apk/debug/*.apk
+          path: V2rayNG/*.apk
