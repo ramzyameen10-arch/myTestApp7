@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">اتصالي</string>
+    <string name="status_disconnected">غير متصل</string>
+    <string name="status_connecting">جاري الاتصال…</string>
+    <string name="status_connected">متصل بأمان</string>
+    <string name="action_connect">اتصال</string>
+    <string name="action_disconnect">قطع الاتصال</string>
+    <string name="action_import">استيراد تكوين</string>
+    <string name="profiles_title">التكوينات</string>
+    <string name="protocol_hint">VLESS · VMess · REALITY · Xray</string>
+    <string name="import_dialog_title">استيراد رابط تكوين</string>
+    <string name="import_dialog_hint">الصق رابط vless:// أو vmess:// أو trojan://</string>
+    <string name="import_name_hint">اسم التكوين (اختياري)</string>
+    <string name="import_confirm">إضافة</string>
+    <string name="cancel">إلغاء</string>
+</resources>
